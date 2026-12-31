@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f8fa">
+<meta name="description" content="트립데스크에서 가상 여행지 여섯 곳의 날짜별 경비와 숙소, 항공 조합을 비교하세요.">
+<title>트립데스크 · 여행비 비교</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="icon" type="image/svg+xml" href="./mark.svg">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header><div class="wrap bar"><div class="logo"><img alt="" src="./mark.svg" width="32" height="32">트립데스크</div><div class="tag">예시 데이터</div><button id="reset">선택 초기화</button></div></header>
+<main class="wrap">
+ <div class="bar heading"><h1>여행비 비교</h1><div class="tools"><label>여행자 <select id="people"></select></label><label><span class="sr">객실 수</span><select id="rooms"></select></label></div></div>
+ <div class="bar filters"><div id="periods" role="group" aria-label="2박 3일 여행 기간"></div><div id="unit" role="group" aria-label="금액 단위"></div></div>
+ <section id="overview" aria-label="여행지별 예상 비용"></section>
+ <p class="info">가상 여행지의 2박 3일 예시입니다. 항공, 숙소, 식비, 현지 교통, 관광 비용을 합산합니다.</p>
+ <noscript>여행비를 비교하려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+</main>
+<aside><div class="wrap bar"><div id="cart"></div><button class="primary" id="compare">선택 비교</button></div></aside>
+<dialog aria-labelledby="modal-name"></dialog>
+<div role="status" id="notice"></div>
+</body>
+</html>
